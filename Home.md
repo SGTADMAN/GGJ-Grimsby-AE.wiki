@@ -5,6 +5,7 @@ The game is a visual experience about chasing your dreams, and what to do when t
 Created by:
 
 Adam Connor Lutton - Programming, Level Rigging, Particle Effects
+
 Eduards Brown - Main Programming
 
 Daniel Clark - World Concept
