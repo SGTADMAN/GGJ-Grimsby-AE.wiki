@@ -1,8 +1,10 @@
-Welcome to repository for "Painted Wings", a game created at the Global Game Jam 2015 in Grimsby, United Kingdom.
+# Intro
+Welcome to repository for "_Painted Wings_", a game created at the Global Game Jam 2015 in Grimsby, United Kingdom.
 
+# Description
 The game is a visual experience about chasing your dreams, and what to do when things don't go as planned.
 
-Created by:
+# **Created by:**
 
 Adam Connor Lutton - Programming, Level Rigging, Particle Effects
 
